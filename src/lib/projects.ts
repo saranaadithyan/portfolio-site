@@ -94,7 +94,22 @@ export const projects: Project[] = [
     status: "Live",
     tags: ["Web App","Productivity"],
   },
-
+  {
+    order:5,
+    slug: "remainder-app",
+    title: "Remainder App",
+    summary:
+      "An offline-first Android application built with Kotlin, Jetpack Compose, Material 3, Room, and WorkManager that lets users schedule recurring notifications using simple presets or standard 5-field cron expressions.",
+    images: [{
+      src: "/placeholder-project.png",
+      alt: ""
+    }],
+    technologies: ["Android", "Kotlin", "Offline",],
+    githubUrl: "",
+    liveUrl: "",
+    status: "Live",
+    tags: ["Mobile App"],
+  },
 ];
 
 export function getAllProjects(): Project[] {
